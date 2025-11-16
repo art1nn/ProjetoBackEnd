@@ -1,0 +1,186 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+/* Reset + fonte global */
+:root {
+  --primary: #0f6c75;
+  --bg: #f0f0f0;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  background: var(--bg);
+  color: #222;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  box-sizing: border-box;
+}
+
+*, *::before, *::after { box-sizing: inherit; }
+
+/* Card centralizado parecido com a referência */
+.login-page {
+  min-height: calc(100vh - 60px); /* deixa espaço para o footer */
+  display: flex;
+  align-items: center; /* centraliza verticalmente como antes */
+  justify-content: center;
+  padding: 40px 16px 80px; /* espaço para footer */
+  background: #f0f0f0;
+}
+
+/* pilha: título -> logo -> card */
+.login-stack {
+  width: 420px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+/* título acima do logo */
+.project-title {
+  font-size: 28px;
+  color: #0f6c75;
+  margin: 0;
+  text-align: center;
+}
+
+/* imagem/logo exibida acima do card */
+.project-logo {
+  width: 160px;
+  height: auto;
+  max-height: 120px;
+  object-fit: contain;
+  border-radius: 6px;
+  background: #fff;
+  padding: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* mantém o card e demais estilos */
+.login-card {
+  width: 100%;
+  background: #fff;
+  border-radius: 6px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+  padding: 28px;
+  box-sizing: border-box;
+}
+
+.login-title {
+  margin: 0 0 12px;
+  font-size: 32px;
+  text-align: center;
+  color: #0f6c75;
+}
+
+.login-form label {
+  display: block;
+  margin: 10px 0 6px;
+  color: #333;
+  font-size: 14px;
+}
+
+.login-form input[type="email"],
+.login-form input[type="password"] {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #dcdcdc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+.login-form .input-text,
+.login-form input[type="text"] {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #dcdcdc;
+  border-radius: 4px;
+  box-sizing: border-box;
+  font-size: 14px;
+}
+
+/* placeholder mais claro */
+.login-form .input-text::placeholder {
+  color: #aaa;
+}
+
+.login-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 12px 0;
+}
+
+.checkbox input { margin-right: 8px; }
+
+.login-btn {
+  width: 100%;
+  padding: 10px;
+  background: #0f6c75;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 15px;
+  margin-top: 8px;
+}
+
+.login-btn:hover { background: #0d5b61; }
+
+.login-footer {
+  margin-top: 14px;
+  text-align: center;
+  font-size: 13px;
+  color: #666;
+}
+
+.login-msg {
+  margin-top: 8px;
+  color: #b33;
+  font-size: 13px;
+}
+
+.login-header {
+  text-align: center;
+  margin-bottom: 12px;
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.project-title {
+  font-size: 28px;
+  color: #0f6c75;
+  margin: 0;
+}
+
+.logo-placeholder {
+  width: 120px;
+  height: 80px;
+  border: 2px dashed #cfcfcf;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #999;
+  background: #fafafa;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+/* caixa de erro sensível a resposta 400 */
+.login-error-box {
+  width: 100%;
+  box-sizing: border-box;
+  background: #ffecec;
+  color: #9a1f1f;
+  border: 1px solid #f5c6c6;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  font-size: 14px;
+}
